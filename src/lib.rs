@@ -59,6 +59,12 @@ impl SshConfig {
     }
 }
 
+impl Default for SshConfig {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
