@@ -2,6 +2,10 @@
 
 #![forbid(unsafe_code)]
 
+pub mod tunnel;
+
+pub use tunnel::{ForwardKind, Tunnel, TunnelError, TunnelManager};
+
 use std::collections::BTreeMap;
 use std::fmt;
 
