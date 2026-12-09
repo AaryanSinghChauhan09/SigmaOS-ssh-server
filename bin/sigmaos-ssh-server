@@ -14,8 +14,12 @@ cmd="${1:-status}"
 case "$cmd" in
   install)
     if command -v sigmaos-pacman >/dev/null 2>&1 || command -v pacman >/dev/null 2>&1; then
-      if { command -v sigmaos-pacman >/dev/null 2>&1 && sigmaos-pacman installed "$PKG" || pacman -Q "$PKG"; } >/dev/null 2>&1; then log "$PKG already installed"; else
+      if { command -v sigmaos-pacman >/dev/null 2>&1 && sigmaos-pacman installed "$PKG" || pacman -Q "$PKG" || dpkg -s "$PKG" >/dev/null 2>&1; } >/dev/null 2>&1; then log "$PKG already installed"; else
         log "installing $PKG"; sudo sigmaos-pacman install --needed "$PKG" 2>/dev/null || sudo pacman -S --needed --noconfirm "$PKG" || { log "install failed; try AUR/helper for $PKG"; exit 1; }
+      fi
+    elif command -v apt-get >/dev/null 2>&1; then
+      if dpkg -s "$PKG" >/dev/null 2>&1; then log "$PKG already installed"; else
+        log "installing $PKG via apt"; sudo apt-get install -y "$PKG" || { log "apt install failed for $PKG"; exit 1; }
       fi
     else log "no package manager found; install $PKG manually"; fi
     mkdir -p "$CFGDIR"
@@ -29,7 +33,7 @@ case "$cmd" in
   status)
     if command -v "$BIN" >/dev/null 2>&1 || [ -x "/usr/bin/$BIN" ]; then echo "$APP binary: OK ($BIN)"; else echo "$APP binary: not found"; fi
     [ -d "$CFGDIR" ] && echo "config dir: $CFGDIR" || echo "config dir: (not created)"
-    { command -v sigmaos-pacman >/dev/null 2>&1 && sigmaos-pacman installed "$PKG" || pacman -Q "$PKG"; } >/dev/null 2>&1 && echo "package: $PKG installed" || echo "package: $PKG not installed"
+    { command -v sigmaos-pacman >/dev/null 2>&1 && sigmaos-pacman installed "$PKG" || pacman -Q "$PKG" || dpkg -s "$PKG" >/dev/null 2>&1; } >/dev/null 2>&1 && echo "package: $PKG installed" || echo "package: $PKG not installed"
     ;;
   reset)
     rm -rf "$CFGDIR" && log "removed $CFGDIR"
