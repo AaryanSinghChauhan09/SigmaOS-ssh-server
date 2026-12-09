@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~690 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** feat: add apt/dpkg fallback to package wrapper (Debian-family support) (4 hours ago)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (26 minutes ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** app-manager:ssh-server
@@ -26,7 +26,6 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
-
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
