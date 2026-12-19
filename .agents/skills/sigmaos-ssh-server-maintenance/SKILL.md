@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ssh-server-maintenance
-description: Maintain SigmaOS-ssh-server (system): SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-ssh-server (system): SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-ssh-server Maintenance & Parity Skill
