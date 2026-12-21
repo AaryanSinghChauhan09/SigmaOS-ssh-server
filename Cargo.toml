@@ -3,7 +3,7 @@ name = "sigmaos_ssh_server"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: ssh-server"
+description = "SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers."
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
