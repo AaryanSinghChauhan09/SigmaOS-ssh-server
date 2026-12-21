@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ssh-server
 - **Description:** SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust crate — 3 source file(s), ~690 LOC
+- **Implementation:** Rust — 3 source file(s), ~690 LOC + 2 shell script(s), ~99 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Last commit:** docs(wiki): replace boilerplate Home with honest component summary (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
