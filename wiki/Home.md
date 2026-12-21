@@ -4,7 +4,7 @@ SigmaOS integration for OpenSSH server: package management, config deployment, a
 
 ## Overview
 
-`SigmaOS-ssh-server` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ssh-server` — SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
