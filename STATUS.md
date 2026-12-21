@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `SigmaOS-ssh-server` · Version `0.1.0` · Kind `app_integration` · Category `Network`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
 - **Test Evidence:** test.sh: syntax + metadata + isolated-HOME lifecycle checks
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 5 source file(s), 736 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
