@@ -4,7 +4,7 @@ SigmaOS integration for OpenSSH server: package management, config deployment, a
 
 ## Component contract
 
-- **Provides:** app-manager:ssh-server
+- **Provides:** `app-manager:ssh-server`
 - **Maturity:** Implemented
 - **Language:** shell
 
