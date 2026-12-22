@@ -1,19 +1,35 @@
 # SigmaOS-ssh-server
 
-SigmaOS component: **ssh-server**.
+> SigmaOS integration for OpenSSH server — package management, config deployment, CLI helpers
 
-## Overview
-SSH server configuration manager for SigmaOS.
+Manages the OpenSSH daemon for SigmaOS: package installation, `sshd_config`
+deployment, service lifecycle, and SSH tunnel helpers.
 
-## Commands
+## Details
 
-`sigmaos-ssh-server` — SSH server configuration manager.
+- **Kind:** binary (`sigmaos_ssh_server`, module `tunnel`)
+- **Language:** Rust (package-manifest driven)
+- **Maturity:** Implemented — `test.sh`: syntax + metadata + isolated-HOME
+  lifecycle checks
+- **License:** GPL-3.0-or-later
 
-- add/list/enable/disable/set-port/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+test.sh                  # syntax + metadata + isolated-HOME checks
+```
+
+## Usage
+
+```sh
+sigmaos-ssh-server <add|list|remove|enable|disable|start|stop> [name] [path]
+sigmaos-ssh-server <set-port|forward|ssh-tunnels> ...
+sigmaos-ssh-server --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-ssh](https://github.com/AaryanSinghChauhan09/SigmaOS-ssh)
+- [SigmaOS-remote-access](https://github.com/AaryanSinghChauhan09/SigmaOS-remote-access)
