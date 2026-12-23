@@ -31,5 +31,5 @@ sigmaos-ssh-server --help
 
 ## See Also
 
-- [SigmaOS-ssh](https://github.com/AaryanSinghChauhan09/SigmaOS-ssh)
-- [SigmaOS-remote-access](https://github.com/AaryanSinghChauhan09/SigmaOS-remote-access)
+- [SigmaOS-ssh-server](https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server)
+- [SigmaOS-ssh-server](https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server)
