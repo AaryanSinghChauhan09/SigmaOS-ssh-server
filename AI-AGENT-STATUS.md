@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ssh-server
-- **Description:** SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers.
+- **Description:** Integration for OpenSSH server: package management, config deployment, and CLI helpers.
 - **Implementation:** Rust — 3 source file(s), ~690 LOC + 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix See Also links to real fleet repositories (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
